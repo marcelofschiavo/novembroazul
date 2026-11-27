@@ -13,10 +13,12 @@ import { useKit } from "../PalcoContext";
 import type { Slide } from "@/conteudo/blocos";
 
 export function Frase({ slide }: { slide: Slide }) {
+  // Com ilustração, o texto divide a tela com a cena (como nos slides da história).
+  const largura = slide.imagem ? "max-w-[50vw]" : "max-w-[82vw]";
   return (
     <div className="grid w-full grid-cols-[1fr_auto] items-center gap-[5vmin]">
     <div className="flex min-w-0 flex-col gap-[3.4vmin]">
-      <motion.h2 initial="entra" animate="ativo" variants={escreve} className="titulo max-w-[82vw] text-palco-mega text-ink">
+      <motion.h2 initial="entra" animate="ativo" variants={escreve} className={`titulo ${largura} text-palco-mega text-ink`}>
         {slide.titulo}
       </motion.h2>
       {slide.destaque && (
@@ -24,13 +26,13 @@ export function Frase({ slide }: { slide: Slide }) {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.6, duration: 0.5, ease: ENTRADA }}
-          className="max-w-[78vw] text-palco-corpo font-semibold leading-snug text-campanha"
+          className={`${largura} text-palco-corpo font-semibold leading-snug text-campanha`}
         >
           {slide.destaque}
         </motion.p>
       )}
     </div>
-    <IconeGrande nome={slide.icone} />
+    {slide.imagem ? <Cena src={slide.imagem} alt={slide.alt} /> : <IconeGrande nome={slide.icone} />}
     </div>
   );
 }

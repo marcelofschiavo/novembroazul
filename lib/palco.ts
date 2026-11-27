@@ -3,6 +3,7 @@
 import { slidesEmSequencia, type SlideNaSequencia } from "@/conteudo/blocos";
 import { BLOCCHI } from "@/conteudo/it/palco";
 import { BLOCOS_PROBEM } from "@/conteudo/probem";
+import { BLOCOS_PROBEM_ONLINE } from "@/conteudo/probemOnline";
 
 /**
  * Navegação do palco. Puramente local — sem Supabase, sem sessão, sem
@@ -39,10 +40,14 @@ export const SEQUENCIA_ITALIANO: SlideNaSequencia[] = BLOCCHI.flatMap((bloco) =>
 /** Versão para a Probem (/palcoprobem): sintetizada, com o logo do cliente no rodapé. */
 export const SEQUENCIA_PROBEM: SlideNaSequencia[] = BLOCOS_PROBEM.flatMap((bloco) => bloco.slides.map((slide) => ({ bloco, slide })));
 
+/** Versão on-line da Probem (/palcoprobemonline): mais história, menos texto por slide. */
+export const SEQUENCIA_PROBEM_ONLINE: SlideNaSequencia[] = BLOCOS_PROBEM_ONLINE.flatMap((bloco) => bloco.slides.map((slide) => ({ bloco, slide })));
+
 export const CHAVE_POSICAO = "na26:palco:posicao";
 export const CHAVE_POSICAO_ITALIANO = "na26:palcoitaliano:posicao";
 export const CHAVE_POSICAO_CURTA = "na26:palcocurto:posicao";
 export const CHAVE_POSICAO_PROBEM = "na26:palcoprobem:posicao";
+export const CHAVE_POSICAO_PROBEM_ONLINE = "na26:palcoprobemonline:posicao";
 
 export function indiceDoSlide(seq: SlideNaSequencia[], slideId: string | null): number {
   if (!slideId) return 0;
