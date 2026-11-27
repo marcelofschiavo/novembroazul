@@ -52,23 +52,10 @@ export const BLOCOS_PROBEM_ONLINE: Bloco[] = [
         notaApresentador:
           "Personagens fictícios. Pergunte no chat: 'alguém aí conhece um Davi?'. Leia dois ou três nomes, se aparecerem. Não precisa de resposta.",
       }),
-      {
-        id: "o.depois",
-        tipo: "frase",
-        titulo: "“Depois eu vejo.”",
-        icone: "ampulheta",
-        destaque: "A frase mais cara da saúde do homem.",
-        notaApresentador:
-          "Pausa de três segundos depois do título. Pergunte: 'quantos depois-eu-vejo você tem guardados?'. Não é bronca: é reconhecer o padrão.",
-      },
       de("1.4", {
-        numeros: [
-          { valor: "6,6 anos", rotulo: "a menos de vida para o homem", detalhe: "73,3 contra 79,9" },
-          { valor: "69%", rotulo: "dos homens foram ao médico no ano", detalhe: "mulheres: 82%" },
-        ],
         destaque: "Adiar é padrão. Padrão se muda.",
         notaApresentador:
-          "Não é para assustar: é para mostrar que o 'depois eu vejo' do Davi é de muita gente. Boa parte dessa diferença vem de coisas que dá para cuidar cedo.",
+          "Não é para assustar: é para mostrar que o 'depois eu vejo' do Davi é de muita gente. Os dois de baixo mostram que a diferença não é só violência entre jovens: continua depois dos 60, quando pesam as doenças que dá para cuidar cedo. IBGE 2024.",
       }),
       {
         id: "o.seneca",
@@ -98,7 +85,7 @@ export const BLOCOS_PROBEM_ONLINE: Bloco[] = [
     numero: 2,
     titulo: "O painel",
     curto: "Painel",
-    duracaoMin: 9,
+    duracaoMin: 8,
     slides: [
       de("1.6", {
         historia: {
@@ -123,6 +110,57 @@ export const BLOCOS_PROBEM_ONLINE: Bloco[] = [
         notaApresentador:
           "Chat: 'quem sabe a própria pressão? escreva S ou N'. Depois: 'e a cintura?'. Ninguém precisa saber todos — é o primeiro item da próxima consulta.",
       }),
+      {
+        id: "o.pressao",
+        tipo: "numeros",
+        sobre: "O número que não dá sinal",
+        titulo: "A pressão não avisa.",
+        numeros: [
+          { valor: "30%", rotulo: "dos adultos têm pressão alta", detalhe: "capitais, 2024 · eram 23% em 2006" },
+          { valor: "12/8", rotulo: "já é pré-hipertensão", detalhe: "diretriz brasileira, 2025" },
+          { valor: "R$ 0", rotulo: "o remédio, na Farmácia Popular", detalhe: "desde fev/2025" },
+        ],
+        destaque: "Se descobre medindo — na farmácia, na UBS, no trabalho.",
+        fonteIds: ["vigitel2024", "diretrizHA2025", "malta2018", "farmaciaPopular"],
+        notaApresentador:
+          "Pesquisas brasileiras mostram que parte de quem tem pressão alta não sabe: ela só aparece quando se mede. A nova diretriz (2025) passou o normal para abaixo de 12 por 8; de 12 a 13,9 por 8 a 8,9 já pede mudar hábitos. Chat: 'quando foi a última vez que você mediu a pressão? escreva o ano'.",
+      },
+      de("2.3b", {
+        notaApresentador:
+          "Vigitel, capitais: peso e cigarro de 2024, álcool de 2023 (5 doses ou mais numa ocasião), sono medido pela primeira vez. Chat: 'qual desses é o seu?' — ninguém precisa responder. Ligue com o Davi: ronca, dorme mal, explode por pouco. Não é culpa: é por onde começar.",
+      }),
+      {
+        id: "o.sono",
+        tipo: "numeros",
+        sobre: "Sono não é luxo",
+        titulo: "Ronco com pausa é luz do painel.",
+        numeros: [
+          { valor: "7 h", rotulo: "de sono por noite, no mínimo", detalhe: "com horário regular" },
+          { valor: "1 em 3", rotulo: "adultos de São Paulo têm apneia", detalhe: "32,8%, medido em laboratório do sono" },
+          { valor: "4×", rotulo: "mais chance de apneia no homem", detalhe: "peso e idade também pesam" },
+        ],
+        destaque: "Dormir mal cobra na pressão, no peso e no humor.",
+        fonteIds: ["watson2015", "tufik2010"],
+        notaApresentador:
+          "Estudo EPISONO, de São Paulo, com polissonografia em mais de mil adultos. Lembre do Davi: ronca, dorme mal, explode por pouco. Quem dorme ao lado costuma perceber primeiro as pausas na respiração — vale contar ao médico. Dormir pouco de forma habitual se associa a pressão alta, ganho de peso, diabetes e depressão.",
+      },
+      de("2.4", {
+        notaApresentador:
+          "1 minuto em silêncio: cada um dá nota de 0 a 10 para as oito áreas, de cabeça ou num papel. Depois, chat: 'escreva o número da área mais torta'. Leia o padrão que aparecer (sono e corpo costumam liderar). Não é a nota mais baixa que importa: é a roda girar torta. Não é teste: é ferramenta de reflexão — na trilha, ela vira um gráfico que dá para refazer em dezembro.",
+      }),
+    ],
+  },
+  {
+    id: "revisao",
+    numero: 3,
+    titulo: "A revisão",
+    curto: "Revisão",
+    duracaoMin: 8,
+    slides: [
+      de("3.4", {
+        notaApresentador: "Chat: M ou V. Muita gente aposta em verdade.",
+      }),
+      de("3.4r"),
       de("4.1", {
         destaque: "O item certo, na idade certa.",
         linhas: [
@@ -133,6 +171,19 @@ export const BLOCOS_PROBEM_ONLINE: Bloco[] = [
         fonteIds: ["krogsboll2019", "diretrizHA2025", "sbd2024", "sbu", "msInca", "harding2020", "fitSus2026"],
         notaApresentador:
           "Pincelada: a montadora não troca todas as peças em toda revisão — e o médico ajusta ao seu caso. Próstata em uma frase honesta: o PSA não é consenso. A SBU recomenda conversar a partir dos 50 (45 se negro ou com pai ou irmão com a doença); o Ministério da Saúde não indica para todo homem sem sintoma. Em 1.000 homens acompanhados por 16 anos, o exame evita cerca de 2 mortes, com riscos do outro lado (alarme falso, biópsia à toa). A decisão é sua, com o médico. Intestino: o SUS oferece o teste nas fezes dos 50 aos 75.",
+      }),
+      {
+        id: "o.franklin",
+        tipo: "frase",
+        titulo: "Um grama de prevenção vale um quilo de cura.",
+        destaque: "Benjamin Franklin, 1735",
+        icone: "revisao",
+        notaApresentador:
+          "Franklin escreveu isso sobre incêndios na Filadélfia, num jornal de 1735 — e virou regra da saúde. É a revisão por quilometragem em uma frase.",
+      },
+      de("4.7", {
+        notaApresentador:
+          "Quase nunca se fala do intestino no Novembro Azul. Chat: 'alguém sabia que o intestino é o 2º?'. Sem detalhar exame: o SUS oferece o teste nas fezes dos 50 aos 75, a cada 2 anos.",
       }),
       de("4.8", {
         destaque: "Luz acesa não é sentença.",
@@ -156,10 +207,10 @@ export const BLOCOS_PROBEM_ONLINE: Bloco[] = [
   },
   {
     id: "medos",
-    numero: 3,
+    numero: 4,
     titulo: "Os medos",
     curto: "Medos",
-    duracaoMin: 9,
+    duracaoMin: 8,
     slides: [
       de("4.2", {
         historia: {
@@ -184,6 +235,15 @@ export const BLOCOS_PROBEM_ONLINE: Bloco[] = [
         notaApresentador:
           "Pesquisas brasileiras com os próprios homens mostram isso: medo de descobrir, vergonha de se expor, cuidado visto como coisa de mulher, horário que não bate. Chat: 'qual desses pesa mais pra você? escreva o número, de 1 a 4'. Ninguém precisa se explicar.",
       },
+      {
+        id: "o.coragem",
+        tipo: "frase",
+        titulo: "O que a vida quer da gente é coragem.",
+        destaque: "Guimarães Rosa, Grande Sertão: Veredas",
+        icone: "raio",
+        notaApresentador:
+          "Fala do Riobaldo. Coragem aqui não é falta de medo: é ir com medo mesmo. Ponte: e o que o medo diz? Vamos responder a ele.",
+      },
       de("6.2", {
         titulo: "O que o medo diz — e a resposta",
         fonteIds: ["sweeny2010", "gomes2007", "gomes2008", "addis2003"],
@@ -200,6 +260,20 @@ export const BLOCOS_PROBEM_ONLINE: Bloco[] = [
           "Carta 13. O medo de descobrir imagina o pior; a consulta quase sempre encontra algo tratável. Hoje, muito câncer de próstata é só acompanhado de perto: descobrir não quer dizer operar.",
       },
       {
+        id: "o.protect",
+        tipo: "numeros",
+        sobre: "Câncer de próstata localizado, 15 anos depois",
+        titulo: "Descobrir não quer dizer operar.",
+        numeros: [
+          { valor: "97%", rotulo: "não morreram da doença", detalhe: "1.643 homens, 15 anos" },
+          { valor: "3", rotulo: "caminhos: acompanhar, operar ou irradiar", detalhe: "sobrevivência parecida" },
+        ],
+        destaque: "Descobrir cedo dá tempo e dá escolha.",
+        fonteIds: ["hamdy2023"],
+        notaApresentador:
+          "Estudo ProtecT (NEJM 2023): homens com câncer de próstata localizado, sorteados entre monitoramento ativo, cirurgia e radioterapia. A morte pela doença foi baixa e parecida nos três; os tratamentos trouxeram mais efeitos na função urinária e sexual. Por isso, para muitos, acompanhar de perto é uma opção — decidida com o médico. É a resposta ao medo de descobrir.",
+      },
+      {
         id: "o.conserto",
         tipo: "duasColunas",
         sobre: "Vale a pena",
@@ -211,13 +285,22 @@ export const BLOCOS_PROBEM_ONLINE: Bloco[] = [
         destaque: "R$ 3,45 bilhões ao SUS em um ano. Cuidar cedo custa menos.",
         fonteIds: ["nilson2020", "farmaciaPopular"],
         notaApresentador:
-          "Resposta ao 'não tenho tempo nem dinheiro'. O valor é de pressão alta, diabetes e obesidade em 2018 (dado do SUS), 72% dele com gente de 30 a 69 anos — a idade de quem está aqui. Pressão alta descoberta cedo se trata com remédio gratuito; tarde, vira internação. Fernando Pessoa: 'tudo vale a pena se a alma não é pequena'.",
+          "Resposta ao 'não tenho tempo nem dinheiro'. O valor é de pressão alta, diabetes e obesidade em 2018 (dado do SUS), 72% dele com gente de 30 a 69 anos — a idade de quem está aqui. Pressão alta descoberta cedo se trata com remédio gratuito; tarde, vira internação.",
+      },
+      {
+        id: "o.pessoa",
+        tipo: "frase",
+        titulo: "Tudo vale a pena se a alma não é pequena.",
+        destaque: "Fernando Pessoa, “Mar português”, Mensagem",
+        icone: "olho",
+        notaApresentador:
+          "Leia devagar. Uma manhã de consulta vale a pena. Chat: 'o que vale a pena para você cuidar?' — família, viagem, neto, time. Leia algumas respostas.",
       },
     ],
   },
   {
     id: "silencio",
-    numero: 4,
+    numero: 5,
     titulo: "O silêncio dos homens",
     curto: "Silêncio",
     duracaoMin: 8,
@@ -237,11 +320,33 @@ export const BLOCOS_PROBEM_ONLINE: Bloco[] = [
         notaApresentador:
           "Chat: 'qual dessas você ouviu em casa?'. A couraça foi aprendida cedo e já protegeu muita gente — não é para atacar, é para ver o preço: protege do golpe e do cuidado também. Brené Brown: a regra que os homens sentem é 'não pareça fraco'.",
       }),
+      {
+        id: "o.brene",
+        tipo: "frase",
+        titulo: "Vulnerabilidade não é fraqueza.",
+        destaque: "Brené Brown, A coragem de ser imperfeito",
+        icone: "conversa",
+        notaApresentador:
+          "Brené Brown pesquisa vergonha e coragem há mais de 20 anos. Dizer 'não tô bem' é coragem, não fraqueza. É o oposto da couraça do slide anterior.",
+      },
       de("5.1", {
         destaque: "Contando esses sinais, homens e mulheres empatam.",
         notaApresentador:
           "O sinal que se vê em casa costuma ser irritação, não tristeza. Lembre do Davi explodindo por pouco. Slide também para as parceiras.",
       }),
+      de("5.2", {
+        notaApresentador:
+          "Muito homem tem amigo pro futebol e pro churrasco; para a conversa difícil, a lista encolhe. Chat: 'com quantas pessoas você teria a conversa difícil? escreva um número'. O Estudo de Harvard, há mais de 80 anos, chega no mesmo lugar: relações boas mantêm a gente mais saudável.",
+      }),
+      {
+        id: "o.ultimavez",
+        tipo: "pergunta",
+        titulo: "Quando foi a última vez que você respondeu “como você está?” de verdade?",
+        segunda: "E quando foi a última vez que você perguntou — e esperou a resposta?",
+        segundaJa: true,
+        notaApresentador:
+          "Chat opcional: ninguém precisa responder. Deixe 10 segundos de silêncio entre as duas. Ponte para os três jeitos de começar.",
+      },
       {
         id: "o.silencio",
         tipo: "lista",
@@ -249,21 +354,25 @@ export const BLOCOS_PROBEM_ONLINE: Bloco[] = [
         titulo: "Três jeitos de começar",
         icones: ["conversa", "olho", "juntos"],
         itens: ["Trocar o “tô bem” por uma verdade", "Perguntar de novo: “tá tudo bem mesmo?”", "Ter uma pessoa para a conversa difícil"],
-        destaque: "Relações fortes: +50% de chance de sobrevivência.",
-        fonteIds: ["holtlunstad2010", "ruok"],
+        destaque: "A segunda pergunta é a que abre a porta.",
+        fonteIds: ["ruok"],
         notaApresentador:
-          "Muito homem tem amigo pro futebol e pro churrasco; para a conversa difícil, a lista encolhe. A segunda pergunta é a que abre a porta: a primeira resposta é automática. O Estudo de Harvard, há mais de 80 anos, chega no mesmo lugar: relações boas mantêm a gente mais saudável.",
+          "A segunda pergunta é a que abre a porta: a primeira resposta é automática.",
       },
       de("5.3"),
     ],
   },
   {
     id: "junto",
-    numero: 5,
+    numero: 6,
     titulo: "Eu vou junto",
     curto: "Junto",
-    duracaoMin: 6,
+    duracaoMin: 7,
     slides: [
+      de("6.3", {
+        notaApresentador:
+          "Antes da Lia: por que o 'você PRECISA' não funciona. Susto sem caminho trava; cobrança soa como ordem e ativa a resistência (reatância). O que funciona, segundo as revisões: exemplo de outros homens, caminho claro e cuidado apresentado como força. Por isso esta palestra não usa foto de doença nem 'faça senão'.",
+      }),
       de("6.4", {
         notaApresentador:
           "Volta a Lia. A cobrança fez o Davi se fechar: quanto mais pressão, mais resistência. Davi respondeu: '...pode ser.' Mesma preocupação, outra porta. Chat: '1 ou 2: qual você ouviria?'. Pascal: a gente se convence mais pelas razões que descobre sozinho.",
@@ -282,21 +391,40 @@ export const BLOCOS_PROBEM_ONLINE: Bloco[] = [
           "O 'você que sabe' parece respeito, mas fecha a porta. O 'eu vou junto' tira o peso de ir sozinho — e o Davi acaba indo também. Pergunte, ouça sem sermão, sugira um passo, ofereça ir junto e volte a perguntar na semana que vem.",
       }),
       {
-        id: "o.maosdadas",
-        tipo: "frase",
-        titulo: "Não nos afastemos muito, vamos de mãos dadas.",
-        destaque: "Carlos Drummond de Andrade, “Mãos dadas”",
-        icone: "juntos",
-        notaApresentador: "Leia devagar. Silêncio de dois segundos. Fale com quem cuida: parceiras, filhas, amigos — e lembre que quem cuida também precisa de cuidado.",
+        id: "o.time",
+        tipo: "numeros",
+        sobre: "Football Fans in Training, Escócia",
+        titulo: "Homem adere quando é coisa de time.",
+        numeros: [
+          { valor: "39%", rotulo: "perderam 5% do peso ou mais em 12 meses", detalhe: "sem o programa: 11%" },
+          { valor: "747", rotulo: "torcedores de 35 a 65 anos", detalhe: "encontros no próprio clube" },
+        ],
+        destaque: "Junto — em casa, no trabalho, no time — funciona melhor.",
+        fonteIds: ["hunt2014", "sagar2019"],
+        notaApresentador:
+          "Ensaio publicado no Lancet: o programa era no estádio, com a linguagem do futebol e os colegas de torcida. Para quem lidera equipe: campanha em grupo, caminhada do time, liberar uma manhã para a consulta. Chat: 'o que daria para fazer junto aí na sua empresa?'.",
       },
+      {
+        id: "o.quemjunto",
+        tipo: "pergunta",
+        titulo: "Quem você levaria junto à consulta?",
+        segunda: "E quem levaria você?",
+        segundaJa: true,
+        notaApresentador:
+          "Chat: 'escreva só a relação: pai, irmão, amigo, parceira'. Leia algumas. A segunda pergunta costuma pegar: às vezes quem precisa ir somos nós.",
+      },
+      de("7.3", {
+        notaApresentador:
+          "Fale direto com as mulheres e com quem cuida de alguém: parceiras, filhas, mães, amigos. Repare na irritação, não só na tristeza. E com os homens: quem cuida também precisa de cuidado.",
+      }),
     ],
   },
   {
     id: "compromisso",
-    numero: 6,
+    numero: 7,
     titulo: "O compromisso",
     curto: "Compromisso",
-    duracaoMin: 6,
+    duracaoMin: 7,
     slides: [
       de("8.0", {
         notaApresentador:
@@ -306,6 +434,19 @@ export const BLOCOS_PROBEM_ONLINE: Bloco[] = [
         notaApresentador:
           "Final realista: nenhum achou o que temia, os dois acharam algo para cuidar. Volte ao Sêneca: sofremos mais na imaginação. O Davi foi pelo pai e acabou indo por ele mesmo.",
       }),
+      de("8.1", {
+        notaApresentador:
+          "Clique em Começar: 60 segundos. Câmera desligada ajuda — olhos fechados, se quiserem. Silêncio de verdade. Depois, chat opcional: 'o que o seu eu de 70 anos te pediu?'. O efeito é de curto prazo: por isso o compromisso vem colado.",
+      }),
+      {
+        id: "o.clear",
+        tipo: "frase",
+        titulo: "Você não sobe ao nível das suas metas. Cai ao nível dos seus sistemas.",
+        destaque: "James Clear, Hábitos Atômicos",
+        icone: "agenda",
+        notaApresentador:
+          "Meta é 'cuidar da saúde'. Sistema é 'segunda, depois do almoço, eu ligo e marco'. É isso que vem agora.",
+      },
       {
         id: "o.compromisso",
         tipo: "lista",
@@ -316,7 +457,7 @@ export const BLOCOS_PROBEM_ONLINE: Bloco[] = [
         destaque: "Se for ___, então eu ___. Escreva agora.",
         fonteIds: ["gollwitzer2006", "pnaish2009"],
         notaApresentador:
-          "Volte ao 'você sai daqui com'. Escolha um item — só um já vale. 'Vou ver isso' não vira agenda; quando, onde e o quê, sim. Exemplo: 'Se for segunda, depois do almoço, então eu ligo e marco.' Peça que escrevam no lembrete do celular agora, 30 segundos, e quem quiser cole no chat. James Clear: a gente não sobe ao nível das metas, cai ao nível dos sistemas.",
+          "Volte ao 'você sai daqui com'. Escolha um item — só um já vale. 'Vou ver isso' não vira agenda; quando, onde e o quê, sim. Exemplo: 'Se for segunda, depois do almoço, então eu ligo e marco.' Peça que escrevam no lembrete do celular agora, 30 segundos, e quem quiser cole no chat.",
       },
       de("8.3", {
         notaApresentador: "Plano de saúde, UBS pelo SUS ou medicina do trabalho. Confira com o RH o que a sua empresa oferece — só cite o que existe de fato.",
@@ -326,10 +467,10 @@ export const BLOCOS_PROBEM_ONLINE: Bloco[] = [
   },
   {
     id: "perguntas",
-    numero: 7,
+    numero: 8,
     titulo: "Perguntas",
     curto: "Perguntas",
-    duracaoMin: 10,
+    duracaoMin: 8,
     slides: [
       de("9.1", {
         notaApresentador:
